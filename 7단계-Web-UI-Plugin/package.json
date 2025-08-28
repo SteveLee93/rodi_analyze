@@ -1,0 +1,43 @@
+{
+  "name": "rodi-stage7-web-ui-plugin",
+  "version": "7.0.0",
+  "description": "RODI 7단계: Web UI + Plugin System + GraphQL API + 브라우저 기반 로봇 제어",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "graphql": "node web-server/graphql-server.js",
+    "web-ui": "cd web-ui && npm start",
+    "example": "node examples/microservices-demo.js",
+    "test": "node test-stage7-completion.js",
+    "test-microservices": "node test/test-microservices.js",
+    "test-script": "node test/test-script-interpreter.js",
+    "check-env": "node setup-checker.js",
+    "build-native": "cd src/native && node-gyp rebuild",
+    "build-robot": "cd src/native && node-gyp rebuild --binding=robot_binding.gyp",
+    "clean-native": "cd src/native && node-gyp clean",
+    "test-complete": "npm run test && echo '\n✅ 7단계 완료 조건 검증 완료!'"
+  },
+  "keywords": ["rodi", "web-ui", "graphql", "plugin-system", "asar", "react", "microservices", "learning", "stage7"],
+  "author": "RODI Learning Team",
+  "license": "ISC",
+  "engines": {
+    "node": "14.4.0"
+  },
+  "dependencies": {
+    "winston": "^3.8.2",
+    "node-addon-api": "^5.0.0",
+    "lodash": "^4.17.21",
+    "eventemitter3": "^4.0.7",
+    "esprima": "^4.0.1",
+    "mqtt": "^4.3.7",
+    "apollo-server-express": "^3.12.0",
+    "apollo-server-testing": "^2.25.4",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "graphql": "^16.6.0",
+    "asar": "^3.2.0"
+  },
+  "devDependencies": {
+    "node-gyp": "^9.0.0"
+  }
+}

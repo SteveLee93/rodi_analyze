@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(/C:\\git\\v3\\v3/**)",
+      "Read(/C:\\git\\v3\\v3\\src\\rodi\\code/**)",
+      "Read(/C:\\git\\v3\\v3\\src\\ctrlink\\code/**)",
+      "Read(/C:\\git\\v3\\v3/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

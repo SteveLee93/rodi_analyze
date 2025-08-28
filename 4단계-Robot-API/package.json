@@ -1,0 +1,31 @@
+{
+  "name": "rodi-stage4-robot-api",
+  "version": "4.0.0",
+  "description": "RODI 4단계: Robot API + C++ 바인딩 + 가상 로봇 제어 시스템",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "example": "node examples/robot-control.js",
+    "test": "node test/test-robot.js",
+    "check-env": "node setup-checker.js",
+    "build-native": "cd src/native && node-gyp rebuild",
+    "build-robot": "cd src/native && node-gyp rebuild --binding=robot_binding.gyp",
+    "clean-native": "cd src/native && node-gyp clean",
+    "test-complete": "npm run test && echo '\n✅ 4단계 완료 조건 검증 완료!'"
+  },
+  "keywords": ["rodi", "robot-api", "cpp-binding", "native-addon", "robot-simulator", "learning", "stage4"],
+  "author": "RODI Learning Team",
+  "license": "ISC",
+  "engines": {
+    "node": "14.4.0"
+  },
+  "dependencies": {
+    "winston": "^3.8.2",
+    "node-addon-api": "^5.0.0",
+    "lodash": "^4.17.21",
+    "eventemitter3": "^4.0.7"
+  },
+  "devDependencies": {
+    "node-gyp": "^9.0.0"
+  }
+}

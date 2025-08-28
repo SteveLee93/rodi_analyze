@@ -1,0 +1,29 @@
+{
+  "name": "rodi-stage3-core-framework",
+  "version": "3.0.0",
+  "description": "RODI 3단계: Core Framework + 이벤트 시스템",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "example": "node examples/event-demo.js",
+    "test": "node test/test-framework.js",
+    "check-env": "node setup-checker.js",
+    "build-native": "cd src/native && node-gyp rebuild",
+    "clean-native": "cd src/native && node-gyp clean"
+  },
+  "keywords": ["rodi", "core-framework", "event-system", "dependency-injection", "learning", "stage3"],
+  "author": "RODI Learning Team",
+  "license": "ISC",
+  "engines": {
+    "node": "14.4.0"
+  },
+  "dependencies": {
+    "winston": "^3.8.2",
+    "node-addon-api": "^5.0.0",
+    "lodash": "^4.17.21",
+    "eventemitter3": "^4.0.7"
+  },
+  "devDependencies": {
+    "node-gyp": "^9.0.0"
+  }
+}

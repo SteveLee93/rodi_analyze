@@ -1,0 +1,31 @@
+{
+  "name": "rodi-stage5-script-interpreter",
+  "version": "5.0.0",
+  "description": "RODI 5단계: Script Interpreter + JavaScript AST 파싱 + 로봇 스크립트 실행 시스템",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "example": "node examples/script-demo.js",
+    "test": "node test/test-script-interpreter.js",
+    "check-env": "node setup-checker.js",
+    "build-native": "cd src/native && node-gyp rebuild",
+    "build-robot": "cd src/native && node-gyp rebuild --binding=robot_binding.gyp",
+    "clean-native": "cd src/native && node-gyp clean",
+    "test-complete": "npm run test && echo '\n✅ 5단계 완료 조건 검증 완료!'"
+  },
+  "keywords": ["rodi", "script-interpreter", "javascript-ast", "esprima", "robot-script", "ast-parser", "learning", "stage5"],
+  "author": "RODI Learning Team",
+  "license": "ISC",
+  "engines": {
+    "node": "14.4.0"
+  },
+  "dependencies": {
+    "winston": "^3.8.2",
+    "node-addon-api": "^5.0.0",
+    "lodash": "^4.17.21",
+    "eventemitter3": "^4.0.7"
+  },
+  "devDependencies": {
+    "node-gyp": "^9.0.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "rodi-stage2-native-addon-basics",
+  "version": "1.0.0",
+  "description": "RODI 2단계: C++ Native Addon 기초 (고위험 구간)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "example": "node examples/native-basic.js",
+    "test": "node test/test-native.js",
+    "check-env": "node setup-checker.js",
+    "build-native": "cd src/native && node-gyp rebuild",
+    "clean-native": "cd src/native && node-gyp clean"
+  },
+  "keywords": ["rodi", "native-addon", "c++", "n-api", "learning", "stage2"],
+  "author": "RODI Learning Team",
+  "license": "ISC",
+  "engines": {
+    "node": "14.4.0"
+  },
+  "dependencies": {
+    "winston": "^3.8.2",
+    "node-addon-api": "^5.0.0"
+  },
+  "devDependencies": {
+    "node-gyp": "^9.0.0"
+  }
+}
